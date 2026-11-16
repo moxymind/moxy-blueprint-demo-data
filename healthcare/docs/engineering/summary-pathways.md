@@ -8,3 +8,6 @@ assessment before implementing a production path.
 
 Confluence: Discharge summary pathway review; Records correction and summary
 follow-up.
+
+`SummaryPathwayInvestigation.java` compares synthetic pathway observations; it
+does not generate summaries or verify that any patient history was updated.

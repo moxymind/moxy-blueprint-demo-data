@@ -10,6 +10,8 @@ After compiling with the command in DEMO-DATA.md, run the additional checks:
 ```bash
 java -cp out demo.general.BookingInvestigationTest
 java -cp out demo.healthcare.DischargeInvestigationTest
+java -cp out demo.healthcare.DocumentationExamplesTest
+java -cp out demo.healthcare.ExtendedInvestigationTest
 java -cp out demo.railway.RailwayInvestigationTest
 ```
 
