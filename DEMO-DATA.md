@@ -25,3 +25,5 @@ java -cp out demo.railway.RailwayExampleTest
 ```
 
 The examples are not connected to Jira, Confluence, or real services.
+
+Re-read for the demo on 2026-11-25.
